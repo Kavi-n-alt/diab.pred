@@ -1,0 +1,2 @@
+# diab.pred
+DIABETIC_PREDICTION
